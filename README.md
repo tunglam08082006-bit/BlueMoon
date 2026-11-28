@@ -13,17 +13,23 @@ Bài tập lớn IT3180 của nhóm 12. BlueMoon là ứng dụng web phục v�
 
 Chức năng phương tiện và thu hộ dịch vụ (BM-US-021–022) được dự kiến cho v2.0. Backend sử dụng Java với Spring Boot. Dữ liệu được lưu trong MySQL.
 
-## Phân công thiết kế làm đầu vào cho lập trình
+## Thiết kế làm đầu vào cho lập trình
 
-| Thành viên | Phần thiết kế |
-| --- | --- |
-|  | Kiến trúc hệ thống, sơ đồ gói và tổng hợp tài liệu thiết kế (SDD) |
-|  | API cho các chức năng v1.0 |
-|  | ERD, bảng MySQL và ràng buộc dữ liệu |
-|  | Sơ đồ lớp, đặc tả phương thức và biểu đồ tuần tự |
-|  | Giao diện khoản thu và báo cáo cho BM-US-011–020 |
-|  | Quy ước giao diện chung, màn hình tài khoản và dân cư cho BM-US-001–010 |
+Xem người phụ trách và bản bàn giao mới nhất tại tab **Thiết kế** trong bảng dự án của nhóm.
 
-## Quy trình làm việc đề xuất
+| Phần thiết kế |
+| --- |
+| Kiến trúc hệ thống, sơ đồ gói và tổng hợp tài liệu thiết kế (SDD) |
+| API cho các chức năng v1.0 |
+| ERD, bảng MySQL và ràng buộc dữ liệu |
+| Sơ đồ lớp, đặc tả phương thức và biểu đồ tuần tự |
+| Giao diện khoản thu và báo cáo cho BM-US-011–020 |
+| Quy ước giao diện chung, màn hình tài khoản và dân cư cho BM-US-001–010 |
 
-Mỗi thay đổi bắt đầu từ một User Story. Ví dụ, người thực hiện BM-US-006 có thể mở nhánh `feature/BM-US-006-ho-gia-dinh` từ `main`. Khi mở pull request, ghi mã Story, phần đã làm và cách kiểm tra theo tiêu chí chấp nhận của Story để thành viên khác rà soát trước khi gộp.
+## Bắt đầu đóng góp
+
+1. Xem [mục tiêu và danh sách công việc Sprint 1](docs/sprint-01.md). Nhóm xác nhận người làm, ước lượng và lịch trong Sprint Planning.
+2. Bấm **Fork** để tạo bản sao trên tài khoản GitHub của bạn. Clone bản sao, tạo nhánh theo mã Story và push lên fork theo [hướng dẫn đóng góp](CONTRIBUTING.md).
+3. Mở Pull Request từ nhánh của bạn vào `main` của kho BlueMoon. Dẫn Issue và ghi cách kiểm tra theo tiêu chí chấp nhận để người phụ trách rà soát.
+
+[#1](https://github.com/tunglam08082006-bit/BlueMoon/issues/1) theo dõi việc dựng bộ khung Spring Boot, kết nối MySQL và chuẩn bị hướng dẫn chạy thử dùng chung. [Tất cả Issues](https://github.com/tunglam08082006-bit/BlueMoon/issues)
