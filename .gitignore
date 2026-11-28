@@ -1,0 +1,17 @@
+# Java and build tools
+target/
+build/
+.gradle/
+*.class
+
+# IDE and local configuration
+.idea/
+*.iml
+.vscode/
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+application-local.yaml
+*.log
