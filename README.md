@@ -15,16 +15,16 @@ Chức năng phương tiện và thu hộ dịch vụ (BM-US-021–022) được
 
 ## Thiết kế làm đầu vào cho lập trình
 
-Xem người phụ trách và bản bàn giao mới nhất tại tab **Thiết kế** trong bảng dự án của nhóm.
+Xem người phụ trách và bản bàn giao mới nhất tại tab **Thiết kế** trong bảng dự án của nhóm. Mở [danh mục thiết kế](docs/thiet-ke/) hoặc bấm vào từng dòng để đến thư mục tương ứng.
 
 | Phần thiết kế |
 | --- |
-| Kiến trúc hệ thống, sơ đồ gói và tổng hợp tài liệu thiết kế (SDD) |
-| API cho các chức năng v1.0 |
-| ERD, bảng MySQL và ràng buộc dữ liệu |
-| Sơ đồ lớp, đặc tả phương thức và biểu đồ tuần tự |
-| Giao diện khoản thu và báo cáo cho BM-US-011–020 |
-| Quy ước giao diện chung, màn hình tài khoản và dân cư cho BM-US-001–010 |
+| [Kiến trúc hệ thống, sơ đồ gói và tổng hợp tài liệu thiết kế (SDD)](docs/thiet-ke/01-kien-truc-va-sdd/) |
+| [API cho các chức năng v1.0](docs/thiet-ke/02-api-backend/) |
+| [ERD, bảng MySQL và ràng buộc dữ liệu](docs/thiet-ke/03-co-so-du-lieu/) |
+| [Sơ đồ lớp, đặc tả phương thức và biểu đồ tuần tự](docs/thiet-ke/04-lop-va-tuong-tac/) |
+| [Giao diện khoản thu và báo cáo cho BM-US-011–020](docs/thiet-ke/05-giao-dien-thu-phi-bao-cao/) |
+| [Quy ước giao diện chung, màn hình tài khoản và dân cư cho BM-US-001–010](docs/thiet-ke/06-giao-dien-tai-khoan-dan-cu/) |
 
 ## Bắt đầu đóng góp
 
