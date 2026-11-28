@@ -17,12 +17,12 @@ Chức năng phương tiện và thu hộ dịch vụ (BM-US-021–022) được
 
 | Thành viên | Phần thiết kế |
 | --- | --- |
-| Lường Nguyễn Anh Minh | Kiến trúc hệ thống, sơ đồ gói và tổng hợp tài liệu thiết kế (SDD) |
-| Hoàng Việt Anh | API cho các chức năng v1.0 |
-| Đoàn Trung Nghĩa | ERD, bảng MySQL và ràng buộc dữ liệu |
-| Hoàng Tùng Lâm | Sơ đồ lớp, đặc tả phương thức và biểu đồ tuần tự |
-| Nguyễn Gia Bảo | Giao diện khoản thu và báo cáo cho BM-US-011–020 |
-| Hoàng Phúc Bảo | Quy ước giao diện chung, màn hình tài khoản và dân cư cho BM-US-001–010 |
+|  | Kiến trúc hệ thống, sơ đồ gói và tổng hợp tài liệu thiết kế (SDD) |
+|  | API cho các chức năng v1.0 |
+|  | ERD, bảng MySQL và ràng buộc dữ liệu |
+|  | Sơ đồ lớp, đặc tả phương thức và biểu đồ tuần tự |
+|  | Giao diện khoản thu và báo cáo cho BM-US-011–020 |
+|  | Quy ước giao diện chung, màn hình tài khoản và dân cư cho BM-US-001–010 |
 
 ## Quy trình làm việc đề xuất
 
